@@ -7,8 +7,9 @@
 
 D4RL is an open-source benchmark for offline reinforcement learning. It provides standardized environments and datasets for training and benchmarking algorithms. A supplementary [whitepaper](https://arxiv.org/abs/2004.07219) and [website](https://sites.google.com/view/d4rl/home) are also available.
 
-This repo is a Gymnasium-compatible fork of upstream D4RL. The original D4RL stays Gym-based and is the canonical reference; this fork keeps the same env IDs/datasets but updates the code to **Gymnasium**.
+**This repo is a Gymnasium-compatible fork of upstream D4RL. The original D4RL stays Gym-based and is the canonical reference; this fork keeps the same env IDs/datasets but updates the code to** **Gymnasium**.
 
+Videos generated for the 91 d4rl environments are available in the `videos_mp4` folder--feel free to check it out before proceeding to clone this repo. 
 
 ## Requirements
 
